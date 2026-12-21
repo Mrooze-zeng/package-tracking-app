@@ -1,6 +1,11 @@
 # 速递聚合（Tauri v2 多平台中国大陆快递追踪 App）
 
-基于 **Tauri v2 + React + TypeScript + Vite + Tailwind CSS + Leaflet** 构建的中国大陆快递聚合应用，支持一套代码打包生成 **Windows / macOS / Linux / Android / iOS** 多平台应用。
+基于 **Tauri v2 + React + TypeScript + Vite + Tailwind CSS + Leaflet** 构建的中国大陆快递聚合应用，支持一套代码打包生成 **PWA / Windows / macOS / Linux / Android / iOS** 多平台应用。
+
+## 在线体验与下载
+
+- **PWA 在线版（GitHub Pages）**：https://mrooze-zeng.github.io/package-tracking-app/
+- **桌面端 / Android 安装包（GitHub Releases）**：https://github.com/Mrooze-zeng/package-tracking-app/releases
 
 ## 核心功能
 
